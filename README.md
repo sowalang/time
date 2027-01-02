@@ -2,7 +2,7 @@
 
 Biblioteka w języku [Sowa](https://github.com/sowalang/sowa): terminy, różnice dat i strefy czasowe.
 
-**Wersje 0.x są próbne.** Funkcje i typy mogą się zmienić w każdej wersji. Biblioteka wymaga Sowy nowszej niż 0.3.0.
+**Wersje 0.x są próbne.** Funkcje i typy mogą się zmienić w każdej wersji. Biblioteka wymaga Sowy 0.3.2.
 
 ```sh
 sowa add https://github.com/sowalang/time
